@@ -48,7 +48,7 @@ All project results are **five-epoch CIFAR-10** runs with TANet-Tiny, T = 4 and 
 ├── report/
 │   └── ugp-report.pdf         19-page project report
 └── video/
-    └── WhatsApp Video 2026-11-13 at 12.29.09.mp4    4 min 33 s narrated walkthrough
+    └── presentation_video.mp4    4 min 33 s narrated walkthrough
 ```
 
 ---
